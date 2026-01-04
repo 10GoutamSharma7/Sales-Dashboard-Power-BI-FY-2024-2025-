@@ -1,0 +1,33 @@
+🧩 1. Define the Problem
+
+The marketing team lacks clarity on which product categories and brands are driving profitability and which are underperforming.
+There's also uneven regional sales distribution, making it difficult to allocate marketing budgets effectively.
+The dashboard was built to uncover these gaps and guide smarter decisions.
+
+🎯 2. State the Goal
+
+The dashboard helps the business team:
+-Identify top-selling categories and brands
+-Track profitability and cost efficiency
+-Pinpoint regional sales strengths and weaknesses
+-Align marketing efforts with high-performing segments
+
+📊 3. Explain Only Important KPIs / Visuals  
+
+-Total Profit: ₹23M vs Total Cost: ₹76M → Indicates strong margins but high operational costs.
+-Quantity by Category → Monitors lead sales (1843 units), while Motherboards and NICs are lowest.
+-Sales by Brand → Intel (18.89%), Samsung (16.28%), and Dell (14.34%) dominate, suggesting brand loyalty.
+-Sales by State (Map) → Reveals regional disparities, with some states showing minimal activity.
+
+🔍 4. Identify the Root Cause
+
+-Category Skew: Heavy reliance on Monitor sales may indicate limited product promotion diversity.
+-Brand Imbalance: Smaller brands like Hynix and Gigabyte have low market share, possibly due to weak campaigns or shelf presence.
+-Regional Gaps: States with low sales may suffer from poor distribution, lack of localized marketing, or low demand.
+
+✅ 5. Provide a Data-Backed Action Plan
+
+-Diversify Product Focus: Promote underperforming categories like NICs and Motherboards via bundled offers or targeted ads.
+-Strengthen Brand Mix: Collaborate with lower-share brands for joint promotions or better placement.
+-Geo-Targeted Campaigns: Use map insights to launch regional campaigns in low-sales states.
+-Optimize Cost Structure: Review operational expenses to reduce the ₹76M cost and improve profit margins.
